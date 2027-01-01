@@ -1,5 +1,11 @@
 ![Awesome API Management & Centralization — Unified API Gateways, Developer Portals & Control Planes](assets/banner.svg)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 # 🚀 Awesome API Management & Centralization
 
 ## 🌐 Top API Management, API Gateway & Control Plane Ecosystem
@@ -163,6 +169,16 @@ Star the repo if you find it useful!
 
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-API-Management-Centralization&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-API-Management-Centralization&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome API Management & Centralization**! If you found this curated ecosystem guide helpful, please **star, fork, and share** the repository with your team and community.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-ishandutta2007-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
 
 - Centralizing API management requires balancing global governance (consistent authentication, rate limiting, and OpenAPI linting) with team autonomy through declarative GitOps configuration workflows.
 
