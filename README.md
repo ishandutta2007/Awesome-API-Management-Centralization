@@ -63,117 +63,74 @@ The global API management market is estimated at **$6.5B–$8.5B** (2026–2027)
 
 ## Open-Source GitHub Projects
 
+- **[Hoppscotch](https://github.com/hoppscotch/hoppscotch)** [![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=social&color=white)](https://github.com/hoppscotch/hoppscotch/stargazers)  
+  Lightweight, self-hosted open-source API development, testing, and shared collection workspace supporting REST, GraphQL, WebSocket, and gRPC.
 
+- **[Traefik Proxy](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+  Cloud-native application proxy and API gateway that auto-discovers services and centralizes routing, TLS, and middleware policies across Kubernetes and Docker.
 
-- **[Kong Gateway (Open-Source)](https://github.com)**  
-
+- **[Kong Gateway (Open-Source)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native, high-performance open-source API gateway and microservice abstraction layer featuring declarative DB-less configuration, Kubernetes Ingress support, and an extensive plugin ecosystem.
 
+- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
+  Fast, Git-friendly, offline-first open-source API client storing collections directly as plain-text Bru files in source control.
 
-
-- **[Apache APISIX](https://github.com)**  
-
-  Dynamic, real-time, high-performance CNCF/Apache API gateway supporting hot-reloading, multi-protocol routing (REST, gRPC, GraphQL, WebSocket, MQTT), and centralized dashboard management.
-
-
-
-- **[Tyk Gateway (Open-Source)](https://github.com)**  
-
-  Lightweight, open-source Go-based API gateway supporting REST, GraphQL federation, gRPC, rate limiting, quota management, and rich middleware extensibility.
-
-
-
-- **[Gravitee API Management (Open-Source)](https://github.com)**  
-
-  Comprehensive open-source API management suite featuring a reactive gateway, management UI, developer portal, and policy studio for synchronous and event-driven APIs.
-
-
-
-- **[WSO2 API Manager](https://github.com)**  
-
-  Complete open-source full-lifecycle API management platform offering a publisher portal, developer portal, API gateway, traffic manager, and key manager out of the box.
-
-
-
-- **[KrakenD](https://github.com)**  
-
-  Stateless, ultra-high-performance open-source API gateway and Backend-for-Frontend (BFF) aggregator engineered to unify microservices into centralized, declarative endpoints.
-
-
-
-- **[Spotify Backstage](https://github.com)**  
-
+- **[Spotify Backstage](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   CNCF open-source internal developer portal and software catalog widely adopted to centralize OpenAPI, AsyncAPI, gRPC, and GraphQL specifications alongside service ownership.
 
+- **[Swagger UI](https://github.com/swagger-api/swagger-ui)** [![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-ui?style=social&color=white)](https://github.com/swagger-api/swagger-ui/stargazers)  
+  Industry-standard open-source interactive API documentation renderer generated directly from OpenAPI/Swagger specifications.
 
+- **[OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator)** [![GitHub stars](https://img.shields.io/github/stars/OpenAPITools/openapi-generator?style=social&color=white)](https://github.com/OpenAPITools/openapi-generator/stargazers)  
+  Automated open-source code generator for creating client SDKs, server stubs, and documentation from OpenAPI 2.0/3.x definitions across 50+ languages.
 
-- **[Stoplight Spectral](https://github.com)**  
+- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+  Dynamic, real-time, high-performance CNCF/Apache API gateway supporting hot-reloading, multi-protocol routing (REST, gRPC, GraphQL, WebSocket, MQTT), and centralized dashboard management.
 
-  Flexible open-source JSON/YAML linter and ruleset engine for enforcing standardized OpenAPI, AsyncAPI, and API design governance across CI/CD pipelines.
+- **[Tyk Gateway (Open-Source)](https://github.com/TykTechnologies/tyk)** [![GitHub stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
+  Lightweight, open-source Go-based API gateway supporting REST, GraphQL federation, gRPC, rate limiting, quota management, and rich middleware extensibility.
 
-
-
-- **[Envoy Gateway](https://github.com)**  
-
-  CNCF open-source project managing Envoy Proxy as a standalone or Kubernetes-native API gateway implementing the Kubernetes Gateway API standard.
-
-
-
-- **[Solo.io Gloo Gateway](https://github.com)**  
-
-  Cloud-native open-source API gateway built on Envoy Proxy that unifies service discovery, function-level routing, and centralized security policies across legacy and Kubernetes workloads.
-
-
-
-- **[Kusk Gateway (Kubeshop)](https://github.com)**  
-
-  OpenAPI-driven open-source Kubernetes API gateway built on Envoy that automatically configures routing, validation, mocking, and CORS directly from OpenAPI definitions.
-
-
-
-- **[GraphQL Mesh (The Guild)](https://github.com)**  
-
-  Open-source federated API gateway that unifies REST, gRPC, OpenAPI, SOAP, and databases into a single, centrally queryable GraphQL schema.
-
-
-
-- **[WunderGraph Cosmo](https://github.com)**  
-
-  Full-lifecycle open-source GraphQL Federation and API management platform combining a high-performance router, schema registry, composition checks, and analytics.
-
-
-
-- **[Fusio](https://github.com)**  
-
-  Self-hosted open-source API management platform enabling teams to build, version, document, monetize, and centrally govern REST APIs from existing databases or microservices.
-
-
-
-- **[API Platform](https://github.com)**  
-
+- **[API Platform](https://github.com/api-platform/api-platform)** [![GitHub stars](https://img.shields.io/github/stars/api-platform/api-platform?style=social&color=white)](https://github.com/api-platform/api-platform/stargazers)  
   Full-stack open-source framework for building hypermedia and GraphQL APIs with automatic OpenAPI documentation, admin UIs, and standardized serialization.
 
+- **[Scalar](https://github.com/scalar/scalar)** [![GitHub stars](https://img.shields.io/github/stars/scalar/scalar?style=social&color=white)](https://github.com/scalar/scalar/stargazers)  
+  Modern, open-source interactive API documentation portal and browser-based REST API client built from OpenAPI specifications.
 
+- **[KrakenD](https://github.com/krakend/krakend-ce)** [![GitHub stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers)  
+  Stateless, ultra-high-performance open-source API gateway and Backend-for-Frontend (BFF) aggregator engineered to unify microservices into centralized, declarative endpoints.
 
-- **[Apicurio Registry & Studio](https://github.com)**  
+- **[Solo.io Gloo Gateway](https://github.com/solo-io/gloo)** [![GitHub stars](https://img.shields.io/github/stars/solo-io/gloo?style=social&color=white)](https://github.com/solo-io/gloo/stargazers)  
+  Cloud-native open-source API gateway built on Envoy Proxy that unifies service discovery, function-level routing, and centralized security policies across legacy and Kubernetes workloads.
 
-  Open-source API design studio and schema registry for centrally storing, versioning, and validating OpenAPI, AsyncAPI, Avro, Protobuf, and JSON Schema artifacts.
+- **[Stoplight Spectral](https://github.com/stoplightio/spectral)** [![GitHub stars](https://img.shields.io/github/stars/stoplightio/spectral?style=social&color=white)](https://github.com/stoplightio/spectral/stargazers)  
+  Flexible open-source JSON/YAML linter and ruleset engine for enforcing standardized OpenAPI, AsyncAPI, and API design governance across CI/CD pipelines.
 
+- **[GraphQL Mesh (The Guild)](https://github.com/ardatan/graphql-mesh)** [![GitHub stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
+  Open-source federated API gateway that unifies REST, gRPC, OpenAPI, SOAP, and databases into a single, centrally queryable GraphQL schema.
 
+- **[Envoy Gateway](https://github.com/envoyproxy/gateway)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/gateway?style=social&color=white)](https://github.com/envoyproxy/gateway/stargazers)  
+  CNCF open-source project managing Envoy Proxy as a standalone or Kubernetes-native API gateway implementing the Kubernetes Gateway API standard.
 
-### Additional Strong Open-Source Options
+- **[Microcks](https://github.com/microcks/microcks)** [![GitHub stars](https://img.shields.io/github/stars/microcks/microcks?style=social&color=white)](https://github.com/microcks/microcks/stargazers)  
+  CNCF open-source API mocking and contract testing platform across OpenAPI, AsyncAPI, gRPC, and GraphQL specifications.
 
+- **[Gravitee API Management (Open-Source)](https://github.com/gravitee-io/gravitee-api-management)** [![GitHub stars](https://img.shields.io/github/stars/gravitee-io/gravitee-api-management?style=social&color=white)](https://github.com/gravitee-io/gravitee-api-management/stargazers)  
+  Comprehensive open-source API management suite featuring a reactive gateway, management UI, developer portal, and policy studio for synchronous and event-driven APIs.
 
+- **[WunderGraph Cosmo](https://github.com/wundergraph/cosmo)** [![GitHub stars](https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white)](https://github.com/wundergraph/cosmo/stargazers)  
+  Full-lifecycle open-source GraphQL Federation and API management platform combining a high-performance router, schema registry, composition checks, and analytics.
 
-- **[Swagger UI & OpenAPI Generator](https://github.com)** for interactive API documentation rendering and multi-language client/server SDK generation.
+- **[WSO2 API Manager](https://github.com/wso2/product-apim)** [![GitHub stars](https://img.shields.io/github/stars/wso2/product-apim?style=social&color=white)](https://github.com/wso2/product-apim/stargazers)  
+  Complete open-source full-lifecycle API management platform offering a publisher portal, developer portal, API gateway, traffic manager, and key manager out of the box.
 
-- **[Scalar](https://github.com)** for modern, open-source interactive API documentation portals and browser-based REST API clients built from OpenAPI specs.
+- **[Fusio](https://github.com/apioo/fusio)** [![GitHub stars](https://img.shields.io/github/stars/apioo/fusio?style=social&color=white)](https://github.com/apioo/fusio/stargazers)  
+  Self-hosted open-source API management platform enabling teams to build, version, document, monetize, and centrally govern REST APIs from existing databases or microservices.
 
-- **[Hoppscotch](https://github.com)** for a lightweight, self-hosted open-source API development, testing, and shared collection workspace.
+- **[Apicurio Registry](https://github.com/Apicurio/apicurio-registry)** [![GitHub stars](https://img.shields.io/github/stars/Apicurio/apicurio-registry?style=social&color=white)](https://github.com/Apicurio/apicurio-registry/stargazers)  
+  Open-source schema and API design registry for centrally storing, versioning, and validating OpenAPI, AsyncAPI, Avro, Protobuf, and JSON Schema artifacts.
 
-- **[Bruno](https://github.com)** for a fast, Git-friendly, offline-first open-source API client storing collections directly as plain-text files in source control.
-
-- **[Microcks](https://github.com)** for CNCF open-source API mocking and contract testing across OpenAPI, AsyncAPI, gRPC, and GraphQL specifications.
+- **[Kusk Gateway (Kubeshop)](https://github.com/kubeshop/kusk-gateway)** [![GitHub stars](https://img.shields.io/github/stars/kubeshop/kusk-gateway?style=social&color=white)](https://github.com/kubeshop/kusk-gateway/stargazers)  
+  OpenAPI-driven open-source Kubernetes API gateway built on Envoy that automatically configures routing, validation, mocking, and CORS directly from OpenAPI definitions.
 
 
 
