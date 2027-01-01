@@ -1,6 +1,8 @@
-# Awesome-API-Management-Centralization
+![Awesome API Management & Centralization — Unified API Gateways, Developer Portals & Control Planes](assets/banner.svg)
 
-## Top API Management & Centralization Ecosystem
+# 🚀 Awesome API Management & Centralization
+
+## 🌐 Top API Management, API Gateway & Control Plane Ecosystem
 
 
 
@@ -28,23 +30,23 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
 
 
-
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global API management market is estimated at **$6.5B–$8.5B** (2026–2027) and is projected to grow at over 20% CAGR as enterprises consolidate microservices, AI gateways, and multi-cloud APIs. The sector is **moderately fragmented**: hyperscalers (AWS, Azure, Google Cloud Apigee) and enterprise suites (MuleSoft) dominate large-scale cloud deployments, while specialized control-plane and developer-first platforms (Kong, Postman, Tyk, Gravitee) compete fiercely on multi-cloud portability, event-native support, and governance.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +63,7 @@ The global API management market is estimated at **$6.5B–$8.5B** (2026–2027)
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Hoppscotch](https://github.com/hoppscotch/hoppscotch)** [![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=social&color=white)](https://github.com/hoppscotch/hoppscotch/stargazers)  
   Lightweight, self-hosted open-source API development, testing, and shared collection workspace supporting REST, GraphQL, WebSocket, and gRPC.
@@ -138,7 +140,7 @@ The global API management market is estimated at **$6.5B–$8.5B** (2026–2027)
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -156,7 +158,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
