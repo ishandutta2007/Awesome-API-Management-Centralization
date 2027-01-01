@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Twilio API Central (OpenAPI & Platform Governance)](https://twilio.com)**  
-
-  Unified internal API registry, developer portal, and specification-driven platform tooling centralizing OpenAPI schemas, SDK generation, and API standards across product lines.
-
-
-
-- **[Postman (Enterprise API Platform & Private API Network)](https://postman.com)**  
-
-  Collaborative API lifecycle and centralization platform uniting API design, automated testing, mock servers, governance rulesets, and an enterprise-wide Private API Network catalog.
-
-
-
-- **[Kong Konnect](https://konghq.com)**  
-
-  Cloud-native unified API management platform offering a single control plane to govern distributed Kong Gateways, Kubernetes Ingress, AI Gateways, and developer portals across clouds.
-
-
-
-- **[Google Cloud Apigee](https://google.com)**  
-
-  Full-lifecycle enterprise API management suite providing centralized proxy orchestration, monetization, security policies, API hub cataloging, and analytics across hybrid deployments.
-
-
-
-- **[MuleSoft Anypoint Platform](https://mulesoft.com)**  
-
-  Unified integration and API management platform combining Anypoint Exchange (central API catalog), Flex Gateway, API Manager, and automated governance across universal APIs.
-
-
-
-- **[Tyk Cloud](https://tyk.io)**  
-
-  Multi-cloud API management and universal data graph platform centralizing REST, GraphQL, gRPC, and async APIs under a unified control plane and developer portal.
-
-
-
-- **[Gravitee](https://gravitee.io)**  
-
-  Event-native API management platform centralizing synchronous (REST, GraphQL, gRPC) and asynchronous (Kafka, MQTT, WebSocket) APIs with unified governance and portal discovery.
-
-
-
-- **[Stoplight (SmartBear)](https://stoplight.io)**  
-
-  Design-first API governance and centralization platform offering collaborative OpenAPI modeling, automated Spectral style-guide linting, mock servers, and hosted API documentation.
-
-
-
-- **[Azure API Management](https://microsoft.com)**  
-
-  Managed hybrid and multi-cloud API gateway and developer portal centralizing API versioning, policy enforcement, Azure API Center cataloging, and observability.
-
-
-
-- **[AWS API Gateway](https://amazon.com)**  
-
-  Fully managed AWS service for creating, publishing, securing, and centrally monitoring REST, HTTP, and WebSocket APIs at massive scale.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS API Gateway](https://aws.amazon.com/api-gateway/)** | Fully managed AWS service for creating, publishing, securing, and centrally monitoring REST, HTTP, and WebSocket APIs at massive scale. | Starts at $1.00/million HTTP API calls ($3.50/million REST API calls) | 1M HTTP/REST API calls & 1M WebSocket messages/mo for 12 months (AWS Free Tier) | ~$100B+ ARR (AWS / Amazon) |
+| **[Azure API Management](https://azure.microsoft.com/en-us/products/api-management/)** | Managed hybrid and multi-cloud API gateway and developer portal centralizing API versioning, policy enforcement, Azure API Center cataloging, and observability. | Starts at $3.50/million calls (Consumption) or $48.03/mo (Developer) | First 1M calls/mo free forever on Consumption tier | ~$80B+ ARR (Azure / Microsoft) |
+| **[Google Cloud Apigee](https://cloud.google.com/apigee)** | Full-lifecycle enterprise API management suite providing centralized proxy orchestration, monetization, security policies, API hub cataloging, and analytics across hybrid deployments. | Starts at $365/mo/region (PAYG) + $20/million standard proxy calls | 60-day free evaluation org (non-production, 2 environments) | ~$40B+ ARR (Google Cloud) |
+| **[MuleSoft Anypoint Platform](https://www.mulesoft.com/)** | Unified integration and API management platform combining Anypoint Exchange (central API catalog), Flex Gateway, API Manager, and automated governance across universal APIs. | Starts at $2,000/mo (billed annually) | 30-day free trial, full portfolio access, no CC required | ~$38B rev (Salesforce) |
+| **[Twilio API Central](https://www.twilio.com/)** | Unified internal API registry, developer portal, and specification-driven platform tooling centralizing OpenAPI schemas, SDK generation, and API standards across product lines. | Starts at $15/mo (Developer/Team) or bundled with Twilio Enterprise | Free developer account with trial credits (no CC required) | ~$4.4B rev (Twilio) |
+| **[Postman](https://www.postman.com/)** | Collaborative API lifecycle and centralization platform uniting API design, automated testing, mock servers, governance rulesets, and an enterprise-wide Private API Network catalog. | Starts at $9/mo (Solo) or $19/user/mo (Team, billed annually) | Free forever for 1 user, unlimited collection runs, 100 AI credits/mo | $5.6B valuation |
+| **[Kong Konnect](https://konghq.com/products/kong-konnect)** | Cloud-native unified API management platform offering a single control plane to govern distributed Kong Gateways, Kubernetes Ingress, AI Gateways, and developer portals across clouds. | Starts at $25/mo (Serverless control plane) or $200/mo (Hybrid) | 30-day free trial on Konnect Plus with trial credits, no CC required | $2.0B valuation |
+| **[Stoplight (SmartBear)](https://stoplight.io/)** | Design-first API governance and centralization platform offering collaborative OpenAPI modeling, automated Spectral style-guide linting, mock servers, and hosted API documentation. | Starts at $44/mo (Starter team plan) | Free forever for 1 user, basic Stoplight Studio & docs workspace | ~$1.7B valuation (SmartBear) |
+| **[Gravitee](https://www.gravitee.io/)** | Event-native API management platform centralizing synchronous (REST, GraphQL, gRPC) and asynchronous (Kafka, MQTT, WebSocket) APIs with unified governance and portal discovery. | Starts at $2,500/mo (Planet plan, 1 prod + 1 non-prod gateway) | Free forever OSS edition; hosted AI Gateway free up to 100K req/mo | ~$200M est. valuation |
+| **[Tyk Cloud](https://tyk.io/)** | Multi-cloud API management and universal data graph platform centralizing REST, GraphQL, gRPC, and async APIs under a unified control plane and developer portal. | Starts at $2,000/mo (Tyk Core, billed annually) | 48-hour free cloud trial; free forever self-hosted Tyk Gateway OSS | ~$100M est. valuation |
 
 
 
